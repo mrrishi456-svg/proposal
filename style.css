@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    color: #333;
+}
+
+/* Proposal Section */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    text-align: center;
+}
+
+.content {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 40px 30px;
+    border-radius: 20px;
+    max-width: 500px;
+    width: 100%;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+.content h1 {
+    font-size: 2.5rem;
+    color: #d6336c;
+    margin-bottom: 15px;
+}
+
+.content p {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+}
+
+/* Button */
+button {
+    padding: 14px 30px;
+    border: none;
+    border-radius: 30px;
+    background: #ff4d6d;
+    color: #fff;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #d6336c;
+    transform: scale(1.05);
+}
+
+#proposal-text {
+    margin-top: 25px;
+    font-size: 1.8rem;
+    color: #ff4d6d;
+}
+
+/* Love Letter */
+.letter {
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.letter-box {
+    background: #fff;
+    max-width: 700px;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.letter-box h2 {
+    text-align: center;
+    color: #d6336c;
+    font-size: 2rem;
+    margin-bottom: 25px;
+}
+
+.letter-box p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.signature {
+    text-align: right;
+    font-size: 1.2rem;
+    color: #ff4d6d;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .content h1 {
+        font-size: 2rem;
+    }
+
+    #proposal-text {
+        font-size: 1.5rem;
+    }
+
+    .letter-box {
+        padding: 25px;
+    }
+}
